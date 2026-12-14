@@ -33,7 +33,7 @@
     "pdfkit": "0.21.0",
     "pdfjs-dist": "6.5.438",
     "fflate": "0.8.3",
-    "undici": "7.30.0"
+    "undici": "8.14.1"
   },
   "devDependencies": {
     "@xmldom/xmldom": "0.9.12",
