@@ -29,7 +29,7 @@
   },
   "dependencies": {
     "exceljs": "4.4.0",
-    "lunar-javascript": "1.7.7",
+    "lunar-javascript": "1.7.9",
     "pdfkit": "0.21.0",
     "pdfjs-dist": "6.5.438",
     "fflate": "0.8.3",
